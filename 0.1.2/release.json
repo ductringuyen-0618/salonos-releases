@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "0.1.2",
+  "sequence": 2,
+  "floor": "0.1.0",
+  "notBefore": "2026-12-02T08:06:58Z",
+  "expires": "2027-01-31T08:06:58Z",
+  "keyId": "k-0b7612c8cf4cd244",
+  "zipSha256": "a62e741525741dc40059015b2ff52e367ad9b3b79ad2a6adbe66df7ed459c6eb",
+  "zipSize": 7641229,
+  "manifestSha256": "d4d2a1df4ed955701e5e41df1a150257ca7e0e7e38e2013a0086709031ab2cb3",
+  "migrations": [
+    "0051_promotions"
+  ],
+  "schemaCompatibleWith": null,
+  "node": "22.0.0",
+  "platform": "win32",
+  "trustCodeChanged": false
+}
